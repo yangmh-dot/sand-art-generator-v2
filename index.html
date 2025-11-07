@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>沙畫表演自動生成器 | Sand Art Prompt Generator</title>
+
+  <meta name="description" content="AI 沙畫表演自動生成器，支援英中雙語 prompt、時長、速度選擇，可離線使用的 PWA 版本。" />
+  <meta name="keywords" content="沙畫, Sand Art, AI prompt, generator, 表演藝術, 生成器, PWA" />
+  <meta property="og:title" content="Sand Art Prompt Generator" />
+  <meta property="og:description" content="自動生成 AI 沙畫表演提示，可選時長與速度，支援離線使用。" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>🎨 沙畫表演自動生成器</h1>
+    <p class="subtitle">Sand Art Prompt Generator（AI 輔助創作）</p>
+
+    <div class="options">
+      <label>
+        製作秒數：
+        <select id="duration">
+          <option value="10">10 秒</option>
+          <option value="15" selected>15 秒</option>
+        </select>
+      </label>
+
+      <label>
+        動畫速度：
+        <select id="speed">
+          <option value="normal" selected>正常</option>
+          <option value="2x">2 倍速</option>
+          <option value="4x">4 倍速</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="prompt-box">
+      <p id="prompt-en" class="prompt-en">Click “Generate” to create a sand art prompt.</p>
+      <p id="prompt-zh" class="prompt-zh"></p>
+    </div>
+
+    <div class="buttons">
+      <button id="generate">Generate Prompt</button>
+      <button id="copy">📄 Copy</button>
+    </div>
+
+    <footer>© 2025 Sand Art Prompt Generator</footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>

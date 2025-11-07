@@ -1,0 +1,18 @@
+{
+  "themes": [
+    {"name": "Nature Landscape", "zh": "自然景色"},
+    {"name": "Love Story", "zh": "愛情故事"},
+    {"name": "Ocean Waves", "zh": "海浪之舞"},
+    {"name": "Childhood Memory", "zh": "童年回憶"},
+    {"name": "Cultural Legend", "zh": "文化傳說"},
+    {"name": "Abstract Emotion", "zh": "抽象情感"},
+    {"name": "Peace and Hope", "zh": "和平與希望"}
+  ],
+  "steps": [
+    {"name": "Spreading Sand", "zh": "鋪沙", "prompt": "artist spreading sand evenly across a glowing lightbox"},
+    {"name": "Drawing Lines", "zh": "勾線", "prompt": "artist using fingertips to draw delicate lines and curves"},
+    {"name": "Color Shading", "zh": "上色", "prompt": "artist using palms to shade areas for depth and gradient"},
+    {"name": "Scene Transition", "zh": "畫面轉換", "prompt": "the sand image morphs seamlessly into another scene"},
+    {"name": "Final Artwork", "zh": "成品展示", "prompt": "completed sand art illuminated under warm yellow light"}
+  ]
+}
